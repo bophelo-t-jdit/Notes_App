@@ -1,0 +1,9 @@
+header {
+  border-bottom: 1px solid black;
+}
+
+.Notes {
+  position: relative;
+  top: 0px;
+  left: 200px;
+}
