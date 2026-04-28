@@ -1,0 +1,7 @@
+Port in use, do:
+
+1. Shutdown the new port created
+
+2. VSCode (Powershell/zsh): Stop-Process -Id (Get-NetTCPConnection -LocalPort <Previous Port Number>).OwningProcess -Force
+
+3. Run and re-use previous port that was in use.
